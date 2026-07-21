@@ -17,13 +17,13 @@ metadata:
     short: jc
 assets:
   parts:
-  - {seq: 0, filename: KR3ee038_000-jc.yaml, hash: 'sha256:fa814ba417209441810385c89e8699ea9addc9c22a04b828e405817686dc7b44'}
+  - {seq: 0, filename: KR3ee038_000-jc.yaml, hash: 'sha256:223a75a34b8fc8ada6063dfe2c71f49bdffb3b768697f7615ae546fc690bfd5d'}
   - {seq: 1, filename: KR3ee038_001-jc.yaml, hash: 'sha256:f781a73baeba11431b7cb57d1e251921318f1c70ac28bc84682d1501b23c46a9'}
   - {seq: 2, filename: KR3ee038_002-jc.yaml, hash: 'sha256:9463402f2f0974172543caef518b34cd16cdb54cf5e1d97943bc3874f593fc45'}
   - {seq: 3, filename: KR3ee038_003-jc.yaml, hash: 'sha256:1fab5e35640a9e6aeee4af8df6d4f4dec2ec2a21cee51a60d5a7cd154dd92632'}
   - {seq: 4, filename: KR3ee038_004-jc.yaml, hash: 'sha256:3233f344cf5daf0d2ae26d810f4dec73efe8a3b177371201a07dfb1d1a0e4150'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ee038_000-jc.markers.yaml, hash: 'sha256:5de0e83f2ba8384625a4b71d522a8b705e6a48a259fec179479bc76902000f5c'}
+  - {seq: 0, role: markers, filename: assets/KR3ee038_000-jc.markers.yaml, hash: 'sha256:27a617af7ffb8f28683acc44522f0e67a231acb02b9efbe61a0b0a07d6f1fb39'}
   - {seq: 1, role: markers, filename: assets/KR3ee038_001-jc.markers.yaml, hash: 'sha256:020771aa7cdf368b6cb837d83087436e9c2c437ffec08ae33ee2cab226ec2156'}
   - {seq: 2, role: markers, filename: assets/KR3ee038_002-jc.markers.yaml, hash: 'sha256:7348b9657ef3e53f44e78d9820348797d6c1d66e3f8db153d2db77c08c9e2cbf'}
   - {seq: 3, role: markers, filename: assets/KR3ee038_003-jc.markers.yaml, hash: 'sha256:cc60f677e4c297b8384ab4e6f831fc32be2f12e4052fe1134dd8cc1dc132e032'}
@@ -33,7 +33,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee038_jc_000-d2.h1s1
     span:
-    - front
+    - body
     - 0
     - 558
   label: 序
@@ -43,7 +43,7 @@ table_of_contents:
     seq: 0
     marker_id: KR3ee038_jc_000-d3.h1s1
     span:
-    - front
+    - body
     - 558
     - 779
   label: 小序
@@ -1589,4 +1589,4 @@ table_of_contents:
   label: 疝門
   type: section
   level: 3
-hash: sha256:7e5ca489a3dd9b4f35836cdd0bfd7f65d760501f134b71b3da8d8b9e40699429
+hash: sha256:82894b548753898047d80a34c2cf3a012b359c42c544c561e44d69ec500673eb
